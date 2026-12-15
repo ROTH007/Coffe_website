@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-white: #ffffff;
+  --color-beige: #f3ebdd;
+  --color-sand: #d8c4a8;
+  --color-coffee: #76543c;
+  --color-espresso: #49372b;
+  --color-muted: #9a795d;
+
+  --font-display: "Playfair Display", "Noto Sans Khmer", serif;
+  --font-body: "DM Sans", "Noto Sans Khmer", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--color-coffee);
+  outline-offset: 2px;
+}
+
+body {
+  background-color: var(--color-white);
+  color: var(--color-espresso);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+:lang(km) {
+  font-family: "Noto Sans Khmer", "DM Sans", sans-serif;
+}
+
+:lang(km) h1,
+:lang(km) h2,
+:lang(km) h3,
+:lang(km) h4 {
+  font-family: "Noto Sans Khmer", "Playfair Display", serif;
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>KAMPOT BREW — A Taste of Cambodia</title>
+    <!--
+      Note: this is a client-rendered React app. src/components/SEO.jsx sets
+      title/description/canonical/Open Graph/JSON-LD per page once React mounts
+      (react-helmet-async). Only <title> is duplicated here as a static fallback —
+      other meta tags are intentionally NOT hardcoded here, because react-helmet-async
+      cannot deduplicate against tags it didn't render itself, which would leave two
+      conflicting <meta name="description"> (etc.) tags in the document.
+      For guaranteed crawlability by bots that don't execute JavaScript (including
+      some AI/LLM crawlers), consider server-side rendering or prerendering before launch.
+    -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

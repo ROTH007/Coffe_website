@@ -1,0 +1,147 @@
+{
+  "_note": "Internal record only — do not expose this file publicly. Images are a mix of client-uploaded photos and stock photography sourced from Pexels (free, commercial-use license, no attribution required). All files live in public/images/ and are referenced by plain static paths. Replace with KAMPOT BREW's own photography when available — none of these imply real customers, staff, farms, or café locations; alt text says so where relevant.",
+  "images": [
+    {
+      "file": "cafe-interior-warm-lighting.jpg",
+      "slot": "Home: Hero",
+      "sourceUrlProvided": "https://unsplash.com/photos/cafe-interior-with-chairs-plants-and-warm-lighting-gWMO31b9ykA",
+      "license": "Unsplash License (as stated by client)",
+      "status": "in use",
+      "note": "Client-uploaded. EXIF software tag reads 'promeai.com', indicating this may be AI-generated rather than the literal Unsplash photo at the URL. Visually matches the slot (café interior, chairs, plants, warm lighting)."
+    },
+    {
+      "file": "cafe-interior-sunlit-counter.jpg",
+      "slot": "Home: Café introduction (highlight thumbnail 1)",
+      "sourceUrlProvided": "https://unsplash.com/photos/cozy-cafe-interior-bathed-in-warm-sunlight-kV6finvoSd0",
+      "license": "Unsplash License (as stated by client)",
+      "status": "in use",
+      "note": "Client-uploaded. Could not independently verify against the Unsplash URL."
+    },
+    {
+      "file": "cafe-interior-window-seating.jpg",
+      "slot": "Our Café: Hero, Our Story: Hero image, Café Gallery",
+      "sourceUrlProvided": "https://unsplash.com/photos/cafe-interior-with-tables-and-chairs-near-window-B5giYHNQPvA",
+      "license": "Unsplash License (as stated by client)",
+      "status": "in use",
+      "note": "Client-uploaded. Reused across multiple slots per client's slot table. Could not independently verify against the Unsplash URL."
+    },
+    {
+      "file": "pour-over-coffee-closeup.jpg",
+      "slot": "Home: Featured coffee, Journal cover ('brewing-at-home'), Café visit/Contact decorative map placeholder",
+      "sourceUrlProvided": "https://www.pexels.com/photo/pour-over-coffee-brewing-process-close-up-34437402/",
+      "license": "Pexels License (as stated by client)",
+      "status": "in use",
+      "note": "Client-uploaded. Original filename was 'pour-over-coffee-ritual-stockcake.jpg', suggesting the actual source may be StockCake rather than Pexels. Could not independently verify."
+    },
+    {
+      "file": "pour-over-coffee-v60-scale.jpg",
+      "slot": "Product Details: gallery slot 2 (all 3 products)",
+      "sourceUrlProvided": "https://www.pexels.com/photo/pour-over-coffee-brewing-with-v60-and-scale-29619148/",
+      "license": "Pexels License (as stated by client)",
+      "status": "in use",
+      "note": "Client-uploaded. Original filename had a different Pexels photo ID than the URL provided (29619148 vs 35625305), but is clearly from Pexels and visually matches the slot."
+    },
+    {
+      "file": "pour-over-coffee-artistic-setup.jpg",
+      "slot": "Product Details: gallery slot 3 (all 3 products)",
+      "sourceUrlProvided": "https://www.pexels.com/photo/artistic-pour-over-coffee-brewing-setup-34386686/",
+      "license": "Pexels License (as stated by client)",
+      "status": "in use",
+      "note": "Client-uploaded. Original filename had a different Pexels photo ID than the URL provided (34386686 vs 29323231), but is clearly from Pexels and visually matches the slot."
+    },
+    {
+      "file": "cafe-lounge-plants.jpg",
+      "slot": "Café Gallery, Home: Café introduction (highlight thumbnail reuse)",
+      "sourceUrlProvided": "https://www.pexels.com/photo/4450335/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Sourced by agent to fill a remaining placeholder per client's 'no blank image areas' instruction. No identifiable faces, no third-party branding."
+    },
+    {
+      "file": "cafe-rattan-corner.jpg",
+      "slot": "Café Gallery",
+      "sourceUrlProvided": "https://www.pexels.com/photo/18623402/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Sourced by agent. No identifiable faces, no third-party branding."
+    },
+    {
+      "file": "espresso-machine-pour.jpg",
+      "slot": "Home: Café introduction (highlight thumbnail 2), Journal cover ('inside-the-cafe')",
+      "sourceUrlProvided": "https://www.pexels.com/photo/4349798/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Hand holding a cup under an espresso machine portafilter; no identifiable face. Alt text notes this is a generic photo, not KAMPOT BREW's own café."
+    },
+    {
+      "file": "coffee-bag-sealing.jpg",
+      "slot": "Home: Café introduction (highlight thumbnail 3, 'From Cup to Bag')",
+      "sourceUrlProvided": "https://www.pexels.com/photo/4820840/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Close-up of a bag being heat-sealed; no face, no visible branding. Chosen over a similar candidate (4820837) that showed an identifiable worker's face."
+    },
+    {
+      "file": "roasted-beans-dark-moody.jpg",
+      "slot": "Our Story: Our Story page hero portrait slot",
+      "sourceUrlProvided": "https://www.pexels.com/photo/16682442/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Sourced by agent to replace an empty 'founding story / team' placeholder with a dark, moody roasted-bean photo matching the brand palette, since no real team portrait exists yet."
+    },
+    {
+      "file": "coffee-cherry-harvest-hand.jpg",
+      "slot": "Our Story: Cambodian Identity story block",
+      "sourceUrlProvided": "https://www.pexels.com/photo/1187761/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Hand holding coffee cherries; no identifiable face. Alt text explicitly notes this is a generic illustrative photo, not KAMPOT BREW's own farm, to avoid implying a false sourcing claim."
+    },
+    {
+      "file": "coffee-roaster-machine.jpg",
+      "slot": "Our Story: Craftsmanship story block",
+      "sourceUrlProvided": "https://www.pexels.com/photo/41575446/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Industrial roasting machine, no face, no third-party branding."
+    },
+    {
+      "file": "coffee-beans-macro.jpg",
+      "slot": "Product: Signature Blend (main image + card + gallery slot 1)",
+      "sourceUrlProvided": "https://www.pexels.com/photo/4177917/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Macro shot of whole roasted beans. Alt text notes this is a generic photo, not the real Signature Blend packaging, since no product photography exists yet."
+    },
+    {
+      "file": "coffee-beans-bw.jpg",
+      "slot": "Product: Dark Roast (main image + card + gallery slot 1), Journal cover ('choosing-a-roast')",
+      "sourceUrlProvided": "https://www.pexels.com/photo/36343666/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Black-and-white dark roasted beans. Deliberately reused for both the Dark Roast product and the related journal article cover (same visual theme), per brand-asset-style repetition allowed by client instructions."
+    },
+    {
+      "file": "coffee-scoop-beans.jpg",
+      "slot": "Product: Ground Filter Roast (main image + card + gallery slot 1), Our Story: Philosophy story block",
+      "sourceUrlProvided": "https://www.pexels.com/photo/22938072/",
+      "license": "Pexels License (free, commercial use, no attribution required)",
+      "status": "in use",
+      "note": "Metal scoop filled with roasted beans. Alt text notes this is a generic photo, not the real Ground Filter Roast packaging."
+    }
+  ],
+  "skipped": [
+    {
+      "file": "4-0e02b1c1-c825-4c04-853b-76e833162ce0-_2.avif",
+      "reason": "Generic unbranded kraft pouch mockup. Superseded — product slots now use real bean photography (see coffee-beans-macro.jpg etc.) instead of staying blank. Left in src/assets/cofffee/, not used."
+    },
+    {
+      "file": "winfull-kraft-multicolour-studio.avif",
+      "reason": "Shows real third-party brand names/logos on packaging ('we:cafe', 'SUNSET', 'KARABILAH'). Would misrepresent another company's product as KAMPOT BREW's. Not used."
+    },
+    {
+      "file": "Tin-Tie-Brown-Kraft-Coffee-Packaging-Bag-with-Clear-Window.avif",
+      "reason": "Shows cookies, not coffee, plus a third-party 'handmade' sticker/logo. Not used."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F3EBDD" />
+  <rect x="40" y="40" width="1120" height="550" fill="none" stroke="#D8C4A8" stroke-width="2" />
+  <text x="600" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#49372B">KAMPOT BREW</text>
+  <text x="600" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#76543C">A Taste of Cambodia.</text>
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#9A795D">Placeholder share image — replace with real brand photography (1200x630 PNG/JPG) before launch</text>
+</svg>
